@@ -593,6 +593,15 @@ img { display: block; max-width: 100%; height: auto; }
   line-height: 1.8;
 }
 
+/* FAQ triangle diagram */
+.pm-diagram svg { display: block; width: 100%; max-width: 352px; height: auto; margin: 1.5rem auto; }
+.pm-diagram text { font-family: var(--font-sans); }
+.pmd-label { font-size: 18px; font-weight: 600; fill: var(--dark); }
+.pmd-line path { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linejoin: round; }
+.pmd-node { fill: var(--accent); }
+.pmd-icon circle, .pmd-icon path { fill: none; stroke: var(--dark); stroke-width: 1.5; stroke-linecap: round; }
+.pmd-node-text { font-size: 16px; font-weight: 600; fill: var(--white); }
+
 /* ── Responsive ───────────────────────────────────────────── */
 @media (max-width: 900px) {
   .hero {
@@ -635,6 +644,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 
 @media (max-width: 540px) {
+  .faq__item { padding-right: 0; }
   .nav { padding: 1rem 1.25rem; }
   .strip__inner { justify-content: flex-start; }
   .hero { padding: 6rem 1.25rem 3rem; }
